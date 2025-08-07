@@ -1,0 +1,12 @@
+- các node phải có khoảng cách với nhau và với địa hình (0.5m)
+
+AUV 0.25m/s
+
+-----Sea terrain------------
+30 nodes
+
+-----River terrain----------
+15 nodes
+
+-----Tunnel terrain---------
+40 nodes
